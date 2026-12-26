@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0.33] - 2026-12-26
+
 ### Changed
 
 - Upgraded projects, container images and build environments to .NET 11 (#619).
@@ -133,7 +135,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.3.4] - 2023-11-17
 
-[unreleased]: https://github.com/Afterlife-Guide/AppSettings.Merge/compare/0.4.11.32...HEAD
+[unreleased]: https://github.com/Afterlife-Guide/AppSettings.Merge/compare/0.5.0.33...HEAD
+[0.5.0.33]: https://github.com/Afterlife-Guide/AppSettings.Merge/compare/0.4.11.32...0.5.0.33
 [0.4.11.32]: https://github.com/Afterlife-Guide/AppSettings.Merge/compare/0.4.10.31...0.4.11.32
 [0.4.10.31]: https://github.com/Afterlife-Guide/AppSettings.Merge/compare/0.4.9.30...0.4.10.31
 [0.4.9.30]: https://github.com/Afterlife-Guide/AppSettings.Merge/compare/0.4.8.29...0.4.9.30
