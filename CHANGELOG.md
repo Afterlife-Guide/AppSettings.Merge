@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Upgraded projects, container images and build environments to .NET 11 (#619).
+
 ## [0.4.11.32] - 2026-10-16
 
 ## [0.4.10.31] - 2026-09-09
